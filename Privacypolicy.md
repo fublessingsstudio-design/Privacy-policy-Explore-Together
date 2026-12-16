@@ -1,7 +1,7 @@
 # Privacy Policy — Explore Together (Birlikte Keşfet / Gemeinsam Entdecken)
 
 **Effective Date:** December 14, 2026  
-**Package Name:** `com.aystudio.birliktekesfet`  
+**Package Name:** `com.aystudio.exploretogetherfamily`  
 **Contact Email:** fublessingsstudio@gmail.com
 
 ## 1. Overview
